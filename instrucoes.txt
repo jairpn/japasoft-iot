@@ -1,0 +1,22 @@
+$tcp = New-Object System.Net.Sockets.TcpClient("127.0.0.1", 9090)
+$stream = $tcp.GetStream()
+$writer = New-Object System.IO.StreamWriter($stream)
+$reader = New-Object System.IO.StreamReader($stream)
+
+$writer.AutoFlush = $true
+
+# Enviando dados como um sensor IoT
+$writer.WriteLine("TEMP:25.3")
+Start-Sleep -Milliseconds 300
+Write-Host "Servidor respondeu: $($reader.ReadLine())"
+
+$writer.WriteLine("UMIDADE:60")
+Start-Sleep -Milliseconds 300
+Write-Host "Servidor respondeu: $($reader.ReadLine())"
+
+$writer.WriteLine("PRESSAO:1013")
+Start-Sleep -Milliseconds 300
+Write-Host "Servidor respondeu: $($reader.ReadLine())"
+
+$tcp.Close()
+Write-Host "Dispositivo desconectado."

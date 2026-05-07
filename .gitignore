@@ -1,0 +1,17 @@
+# Lazarus compilados
+*.exe
+*.dll
+*.o
+*.ppu
+*.a
+*.or
+*.res
+*.compiled
+*.bak
+*.lps
+*.identcache
+*.dbg
+
+# Pastas de saída
+lib/
+backup/

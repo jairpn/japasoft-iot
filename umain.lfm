@@ -1,0 +1,71 @@
+object Form1: TForm1
+  Left = 634
+  Height = 345
+  Top = 280
+  Width = 335
+  BorderIcons = [biSystemMenu, biMinimize]
+  BorderStyle = bsSingle
+  Caption = 'IOT Server'
+  ClientHeight = 345
+  ClientWidth = 335
+  Position = poScreenCenter
+  LCLVersion = '4.6.0.0'
+  object Panel2: TPanel
+    Left = 26
+    Height = 184
+    Top = 152
+    Width = 298
+    Caption = 'Panel2'
+    TabOrder = 5
+  end
+  object Panel1: TPanel
+    Left = 26
+    Height = 138
+    Top = 4
+    Width = 298
+    TabOrder = 4
+  end
+  object lblPorta: TLabel
+    Left = 48
+    Height = 15
+    Top = 24
+    Width = 31
+    Caption = 'Porta:'
+  end
+  object edtPorta: TEdit
+    Left = 48
+    Height = 23
+    Top = 40
+    Width = 120
+    TabOrder = 0
+    Text = '9090'
+  end
+  object btnIniciar: TButton
+    Left = 48
+    Height = 25
+    Top = 96
+    Width = 120
+    Caption = 'Iniciar Servidor'
+    TabOrder = 1
+    OnClick = btnIniciarClick
+  end
+  object btnParar: TButton
+    Left = 192
+    Height = 25
+    Top = 96
+    Width = 115
+    Caption = 'Para Servidor'
+    Enabled = False
+    TabOrder = 2
+    OnClick = btnPararClick
+  end
+  object memLog: TMemo
+    Left = 32
+    Height = 162
+    Top = 160
+    Width = 275
+    ReadOnly = True
+    ScrollBars = ssVertical
+    TabOrder = 3
+  end
+end
